@@ -2,5 +2,5 @@ name: Alternate Node Fields
 type: module
 description: 'Alternate Node Fields to replace default node fields'
 package : Fields
-core_version_requirement: ^10.0
+core_version_requirement: ^10 || ^11
 dependencies:
