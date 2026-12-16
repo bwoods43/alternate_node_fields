@@ -1,0 +1,9 @@
+{
+  "name": "bwoods43/alternate_node_fields",
+  "description": "Drupal module that creates alternate fields to replace values for existing fields, including title",
+  "type": "drupal-module",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "drupal/core": "^10 || ^11"
+  }
+}

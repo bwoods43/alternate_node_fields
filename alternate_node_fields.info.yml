@@ -1,6 +1,6 @@
 name: Alternate Node Fields
 type: module
-description: 'Alternate Node Fields to replace default node fields'
+description: 'Drupal module that creates alternate fields to replace values for existing fields, including title'
 package : Fields
 core_version_requirement: ^10 || ^11
-dependencies:
+version: '2.0.x'
